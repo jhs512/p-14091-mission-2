@@ -1,0 +1,136 @@
+git add .;
+git commit -m "fix: correct typo in @Query string in repository";
+git push origin main
+
+git commit --allow-empty -m "3-13 start"
+
+fix: correct typo in @Query string in repository
+feat: add search fucntionality with @Query in repository
+feat: add search script for dynamic question search
+refactor: apply search functionality to paging in template
+feat: add serach form for question in question_list template
+feat: add search bar for question in question_list template
+feat: add question search functionality in service and controller
+feat: add search functionality in QuestionRepository
+feat: add search functionality to question with multiple fields
+feat: apply markdown rendering in question_detail template
+feat: add markdown component in CommonUtil
+feat: add commonmark dependency
+feat: modify answer controller to handle anchor-based redirects
+feat: add redirection with anchor functionality in AnswerController
+feat: add anchor link to answer in template
+fix: correct typo in controller method annotation
+feat: add answer recommentdation feature
+feat: add voter field to question and answer entities
+feat: add answer deletion authentication and endpoint to controller
+feat: display question and answer modifyDate in template
+feat: add answer deletion functionality
+feat: add answer modification functionality in controller
+feat: add answer modification template
+feat: add answer modification functionality to controller and service
+feat: add answer modification button to detail template
+feat: add question deletion functionality to controller and service
+feat: add deletion functionality to template
+feat: add question deletion button to question_detail template
+feat: add question modification functionality to controller
+feat: add question modification funtionality to service
+feat: support question creation and modification in question_form template
+feat: add question modification functionality to QuestionController
+feat: add edit button for question
+feat: add modifyDate filed to Question and Answer entity
+feat: display author to question_list template
+feat: block answer creation for not logged in users
+feat: add redirect to login page for pages requiring authentication
+test: add null data for author field
+feat: add Question controller and service with SiteUser
+feat: add Answer entity, controller and service with SiteUser
+feat: add Question and Answer entities with @ManyToOne relationship to SiteUser
+fix: correct logout functionality in SecurityConfig
+feat: add logout functionality in navbar and SecurityConfig
+feat: add login and logout links with authorization to navbar.html
+feat: add login link to navbar.html
+feat: add login authentication functioanlity with spring security
+feat: add login_form.html template
+feat: add /user/login endpoint to UserController
+feat: add login url in spring security
+feat: add exception handling for duplicate user registration
+feat: add signup link to navbar
+feat: add user signup form to signup_form.html
+feat: add user signup functionality with validation to UserController 
+feat: add UserCreateForm with validation
+feat: add UserService to handle user creation with password encoding
+feat: add service for SiteUser entity
+feat: add repository for SiteUser entity
+feat: add SiteUser entity with id, username, password, email
+feat: apply navbar.html as common layout template
+feat: apply bootstrap.min.js in layout template
+feat: add bootstrap.min.js to /resouces/static
+feat: add navigation bar in layout template
+refactor: apply formErrorsFragment in question_form template
+refactor: apply formErrorsFragment in question_detail template
+feat: add formErrorsFragment to display validation error template
+fix: correct POST /create redirect path to /question/list
+feat: add AnswerForm parameter to /detail/{id} enpoint
+feat: add validation messages in question_detail template
+feat: add validation for answer creation in AnswerController
+feat: add AnswerForm for validation
+refactor: bind inputs using th:field in question_form template
+feat: add /question/create GET endpoint in QuestionController
+feat: add validation feedback to question_form template
+feat: add validation for question creation using QuestionForm
+feat: add QuestionForm for validation annotations
+feat: add validation dependency
+feat: connect question createion endpoint to service layer
+feat: implement question creation service method
+feat: add root redirect to /question/list
+refactor: update question create mapping to POST
+feat: add question_form template
+feat: add /question/create GET endpoint in QuestionController
+feat: add create question qutton in question_list template
+chore: remove unused style.css content
+feat: apply layout inheritance in question_detail template
+fix: change /answer/create/{id} endpoint from GET to POST
+feat: add AnswerController with /answer/create/{id} endpoint
+feat: add form to post answers in question_detail template
+Docs: add detailed explanation for previous commit f7ea36f - fix: correct typo in question_detail template
+refactor: add @RequestMapping("/question") to QuestionController
+feat: render question details in question_detail template
+feat: add question to model in /question/detail/{id} endpoint
+fix: import DataNotFoundException in QuestionService
+feat: create custom DataNotFoundException
+feat: add getQuestion(id) method to QuestionService
+feat: add question_detail template
+feat: add /question/detail/{id} endpoint in QuestionController
+feat: add links to question details in question_list template
+refactor: use service instead of repistory in QuestionController
+feat: add QuestionService with getList method
+feat: add / endpoint to redirect to /question/list
+fix: correct tag and correct syntax in question_list template
+feat : add question list table to question_list template
+fix: add missing semicolon in QuestionController
+feat: fetch questions from repository and add to model
+feat: fetch Questions from QuestionRepository and add questions to model in /question/list
+feat: Update /question/list endpoint to render question_html template
+feat: Add question_list.html template
+feat: add AnswerRepository
+feat: add OneToMany at Question entity
+feat: add junit dependency
+git add src/test/java/com/mysite/sbb/
+feat: add path
+chore: move test files to new package
+test: add questionRepository save test
+test: add QuestionRepository findAll tests
+chore : remove junit jupiter dependency from build.gradle.kts
+test: add QuestionRepository findById tests
+feat: add findBySubject method at QuestionRepository
+chore: enable sql logging in application.yml
+feat: add findBySubjectAndContent method to QuestionRepository
+test: add tests for findBySubjectAndContent method of QuestionRepository to feat: add findBySubjectLike method to QuestionRepository
+test: add tests for findBySubjectLike method
+test: add tests for updating question entity
+test: add tests for deleting Question entity in repository
+test: Add tests for saving Answer entity
+chore: Add missing @Test annotation to test file
+test: Add tests for finding answer entity
+test: Add tests for finding Answer entities via Question entity
+feat: add /question/list endpoint at QuestionController
